@@ -22,3 +22,5 @@ the data was sent to remote repository
 then i cloned the remote repository data into local folder by using git clone along with the link of my github account reopository
 for every change in the file i used git add to the file to track the changes and git log to who made the changes
 also i used code . to make changes in file in vs 
+till now i used push command and pull command 
+now again im send the changed data to push to remote repository
