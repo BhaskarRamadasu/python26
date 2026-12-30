@@ -24,3 +24,4 @@ for every change in the file i used git add to the file to track the changes and
 also i used code . to make changes in file in vs 
 till now i used push command and pull command 
 now again im send the changed data to push to remote repository
+i have made this change in git hub
